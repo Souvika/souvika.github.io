@@ -20,6 +20,34 @@ I have extensive industry experience as an IT Analyst at Tata Consultancy Servic
 <table style="width: 100%; border-collapse: collapse; text-align: left; border: none;">
   <tbody>
     <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Nov 2025</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> My PhD student, <a href="https://www.linkedin.com/in/touseefh/" class="hyperlink">Touseef Hasan</a>, received the Dora Wallace Hodgson – Outstanding Doctoral Student Award.</span></td>
+    </tr> 
+    <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Nov 2025</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Our paper “Zero-Shot Multi-Label Classification of Bangla Documents: Large Decoders vs Classic Encoders” was accepted at AACL BLP 2025.</span></td>
+    </tr>
+    <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Nov 2025</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Our project “Food System Data Acquisition to Support Real-Time Food Navigation using Large Language Models” was funded through the WSU MURPA program.</span></td>
+    </tr>
+    <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Aug 2025</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Our paper “Benchmarking LLMs on the Semantic Overlap Summarization Task” was accepted at EMNLP 2025.</span></td>
+    </tr>
+    <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Jun 2025</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> The Kansas Health Foundation funded our project “Leveraging AI for Food System Data Acquisition and Inquiry”.</span></td>
+    </tr>
+    <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Jan 2025</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Our paper “LLMs as Meta-Reviewers’ Assistants: A Case Study” was accepted at NAACL 2025.</span></td>
+    </tr>
+    <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Dec 2024</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Investigating Annotator Bias in Large Language Models for Hate Speech Detection” was accepted at the NeurIPS 2024 Safe GenAI Workshop.</span></td>
+    </tr>
+    <tr style="border: none;">
       <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Aug 2024</span></td>
       <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> I joined the School of Computing at Wichita State University as a tenure-track Assistant Professor.</span></td>
     </tr>
