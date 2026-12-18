@@ -7,8 +7,9 @@ venue: "Wichita State University"
 date: 2025-01-01
 location: "Wichita, Kansas"
 courses:
-  - "CS770:  Artificial Intelligence"
-  - "CS775:  Information Retrieval"
-  - "CS797Y: Natural Language Processing"
-  - "CS400:  Data Structure"
+  - "Artificial Intelligence"
+  - "Information Retrieval"
+  - "Natural Language Processing"
+  - "Data Structure"
+  - "Machine Learning"
 ---
