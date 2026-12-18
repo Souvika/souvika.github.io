@@ -9,9 +9,7 @@ redirect_from:
 
 <div class="main-title">Souvika Sarkar</div>
 
-I am an AI researcher working at the intersection of Natural Language Processing (NLP), Information Retrieval (IR), and security. My research focuses on making AI more accessible, reliable, and secure for real-world use.
-
-My recent work was carried out at the Accessible AI (A²I) Lab, which I founded as an Assistant Professor in the School of Computing at Wichita State University. The lab focuses on LLM evaluation, knowledge-grounded and agentic AI, AI for security, and the security of AI systems. There, I mentored Ph.D. and M.S. students across these areas.
+I am an AI researcher working at the intersection of Natural Language Processing (NLP), Information Retrieval (IR), and security. My research focuses on making AI more accessible, reliable, and secure for real-world use. My recent work was carried out at the Accessible AI (A²I) Lab, which I founded as an Assistant Professor in the School of Computing at Wichita State University. The lab focuses on LLM evaluation, knowledge-grounded and agentic AI, AI for security, and the security of AI systems. There, I mentored Ph.D. and M.S. students across these areas.
 
 I earned my Ph.D. in Computer Science from Auburn University, where I was fortunate to be advised by <a href="https://karmake2.github.io/" class="hyperlink"> Dr. Shubhra Kanti Karmaker (“Santu”) </a>. At Auburn, I received the 100+ Women Strong Outstanding Departmental Annual Graduate Award and Auburn University’s Outstanding Doctoral Student Award. Before that, I completed my Master’s in Software Engineering at Jadavpur University.
 
@@ -35,7 +33,7 @@ I have extensive industry experience as an IT Analyst at Tata Consultancy Servic
     </tr>
     <tr style="border: none;">
       <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">May 2026</span></td>
-      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> I received the Kansas NSF EPSCoR <a href="#" class="hyperlink">First Award</a> as PI.</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> I received the Kansas NSF EPSCoR <a href="https://www.linkedin.com/posts/schoolofcomputing-collegeofengineering-wichitastate-share-7465079919740555264-U0ix/?utm_source=share&utm_medium=member_desktop&rcm=ACoAADN1024Byc-eZhHikFx9-ueuyx-pA1xgz7U" class="hyperlink">First Award</a> as PI.</span></td>
     </tr>
   </tbody>
   </table>
