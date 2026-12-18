@@ -229,7 +229,7 @@ collections:
     output: true
     permalink: /:collection/:path/
   lab:
-    output: true
+    output: false  # A2I Lab hidden; set back to true to re-enable
     permalink: /:collection/:path/
 
 

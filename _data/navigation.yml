@@ -11,8 +11,8 @@ main:
   - title: "Teaching"
     url: /teaching/
 
-  - title: "A²I Lab"
-    url: /lab/
+  # - title: "A²I Lab"
+  #   url: /lab/
 
   - title: "Portfolio"
     url: /portfolio/
