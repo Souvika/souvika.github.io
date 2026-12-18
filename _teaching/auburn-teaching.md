@@ -3,7 +3,7 @@ title: "Teaching experience 2"
 collection: teaching
 type: "Graduate course"
 permalink: /teaching/auburn-teaching
-venue: "Auburn University (August 2019 - July 2024)"
+venue: "Auburn University"
 date: 2019-01-01
 location: "Auburn, Alabama"
 courses:

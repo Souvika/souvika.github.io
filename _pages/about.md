@@ -9,9 +9,11 @@ redirect_from:
 
 <div class="main-title">Souvika Sarkar</div>
 
-I am an Assistant Professor in the School of Computing at Wichita State University, where I lead the <a href="" class="hyperlink"> Accessible AI (A²I) Lab </a>. My research focuses on making Artificial Intelligence (AI) and Data Science more accessible, usable, and impactful beyond highly technical communities. I work at the intersection of Natural Language Processing (NLP), Information Retrieval (IR), and AI, developing models that enable machines to understand human language with deep semantic and contextual awareness. By exploring how intent, opinion, and emotion are expressed in language, my goal is to build AI systems that are trustworthy, scalable, and beneficial for real-world applications.
+I am an AI researcher working at the intersection of Natural Language Processing (NLP), Information Retrieval (IR), and security. My research focuses on making AI more accessible, reliable, and secure for real-world use.
 
-Before joining Wichita State, I earned my Ph.D. in Computer Science from Auburn University, where I was fortunate to be advised by <a href="https://karmake2.github.io/" class="hyperlink"> Dr. Shubhra Kanti Karmaker (“Santu”) </a>. During my time at Auburn, I was honored with the 100+ Women Strong Outstanding Departmental Annual Graduate Award and Auburn University’s Outstanding Doctoral Student Award. Prior to that, I completed my Master’s in Software Engineering from Jadavpur University.
+My recent work was carried out at the Accessible AI (A²I) Lab, which I founded as an Assistant Professor in the School of Computing at Wichita State University. The lab focuses on LLM evaluation, knowledge-grounded and agentic AI, AI for security, and the security of AI systems. There, I mentored Ph.D. and M.S. students across these areas.
+
+I earned my Ph.D. in Computer Science from Auburn University, where I was fortunate to be advised by <a href="https://karmake2.github.io/" class="hyperlink"> Dr. Shubhra Kanti Karmaker (“Santu”) </a>. At Auburn, I received the 100+ Women Strong Outstanding Departmental Annual Graduate Award and Auburn University’s Outstanding Doctoral Student Award. Before that, I completed my Master’s in Software Engineering at Jadavpur University.
 
 <div class="section-header">Beyond Academia</div>
 I have extensive industry experience as an IT Analyst at Tata Consultancy Services (TCS), where I worked on Microsoft Office SharePoint server management, Office 365 migrations, and workflow automation to enhance enterprise processes.
@@ -20,9 +22,28 @@ I have extensive industry experience as an IT Analyst at Tata Consultancy Servic
 <table style="width: 100%; border-collapse: collapse; text-align: left; border: none;">
   <tbody>
     <tr style="border: none;">
-      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Nov 2025</span></td>
-      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> My PhD student, <a href="https://www.linkedin.com/in/touseefh/" class="hyperlink">Touseef Hasan</a>, received the Dora Wallace Hodgson – Outstanding Doctoral Student Award.</span></td>
-    </tr> 
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Dec 2026</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Our paper “Instructional Goal-Aligned Question Generation for Student Evaluation in Virtual Lab Settings: How Closely Do LLMs Actually Align?” has been accepted to AISI 2027, the Special Track on AI for Social Impact at AAAI 2027.</span></td>
+    </tr>
+    <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Oct 2026</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Our survey “Advancing Security with Digital Twins: A Comprehensive Survey” has been accepted to the Journal of Hardware and Systems Security.</span></td>
+    </tr>
+    <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Jul 2026</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Our paper “SecureRAG-RTL: A Retrieval-Augmented, Multi-Agent, Zero-Shot LLM Driven Framework for Hardware Vulnerability Detection” has been accepted to ISVLSI 2026.</span></td>
+    </tr>
+    <tr style="border: none;">
+      <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">May 2026</span></td>
+      <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> I received the Kansas NSF EPSCoR <a href="#" class="hyperlink">First Award</a> as PI.</span></td>
+    </tr>
+  </tbody>
+  </table>
+
+<details>
+<summary class="hyperlink">Show older news</summary>
+<table style="width: 100%; border-collapse: collapse; text-align: left; border: none;">
+  <tbody>
     <tr style="border: none;">
       <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Nov 2025</span></td>
       <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Our paper “Zero-Shot Multi-Label Classification of Bangla Documents: Large Decoders vs Classic Encoders” was accepted at AACL BLP 2025.</span></td>
@@ -43,13 +64,6 @@ I have extensive industry experience as an IT Analyst at Tata Consultancy Servic
       <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Jan 2025</span></td>
       <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Our paper “LLMs as Meta-Reviewers’ Assistants: A Case Study” was accepted at NAACL 2025.</span></td>
     </tr>
-  </tbody>
-  </table>
-
-<details>
-<summary class="hyperlink">Show older news</summary>
-<table style="width: 100%; border-collapse: collapse; text-align: left; border: none;">
-  <tbody>
     <tr style="border: none;">
       <td style="vertical-align: top; padding: 6px 8px; width: 110px; border: none;"><span class="news-date">Dec 2024</span></td>
       <td style="vertical-align: top; padding: 6px 8px; border: none;"><span class="news-content"> Investigating Annotator Bias in Large Language Models for Hate Speech Detection” was accepted at the NeurIPS 2024 Safe GenAI Workshop.</span></td>
